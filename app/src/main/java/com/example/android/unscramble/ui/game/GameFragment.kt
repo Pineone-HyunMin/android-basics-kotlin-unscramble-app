@@ -51,6 +51,8 @@ class GameFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+        LogUtil.i(2, "가나다라")
+        LogUtil.i(2, "가나다라12")
 
         // Set the viewModel for data binding - this allows the bound layout access
         // to all the data in the VieWModel
